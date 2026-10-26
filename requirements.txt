@@ -1,0 +1,5 @@
+streamlit
+pandas
+scikit-learn
+joblib
+Use compatible package versions if the model was trained with specific versions of scikit-learn.
